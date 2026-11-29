@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "sketchup": {
+      "command": "node",
+      "args": [
+        "C:/Users/Cheong/Desktop/ai-company/scripts/mcp-tcp-bridge.js"
+      ],
+      "env": {}
+    }
+  }
+}

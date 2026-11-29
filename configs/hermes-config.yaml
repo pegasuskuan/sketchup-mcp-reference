@@ -1,0 +1,14 @@
+# Hermes MCP 配置範例
+# 複製到 ~/.config/hermes/mcp.json (Linux/macOS) 或 %APPDATA%\hermes\mcp.json (Windows)
+
+mcpServers:
+  sketchup:
+    command: node
+    args:
+      - "C:/Users/Cheong/Desktop/ai-company/scripts/mcp-tcp-bridge.js"
+    env: {}
+    disabled: false
+
+# 啟用方式：
+# 1. Hermes CLI: hermes mcp test sketchup
+# 2. Hermes Desktop: Settings → MCP → 新增上述配置
